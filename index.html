@@ -1,71 +1,24 @@
 <!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#111214">
-<link rel="manifest" href="manifest.webmanifest">
-<title>Manager Fantasy</title>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111214"><link rel="manifest" href="manifest.webmanifest"><title>Manager Fantasy</title>
 <style>
-:root{--bg:#0d0e10;--panel:#17191d;--panel2:#202329;--muted:#9298a3;--red:#ed343d;--green:#39c987;--line:#2a2d34}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f6f7;font:15px system-ui,-apple-system,Segoe UI,sans-serif}
-header{padding:22px 18px 14px;background:#111214;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}
-.brand{font-size:12px;letter-spacing:2px;color:var(--muted);font-weight:800}.brand b{color:var(--red)}
-h1{font-size:24px;margin:5px 0 0}.wrap{max-width:680px;margin:auto;padding:16px 14px 90px}
-.row{display:flex;gap:10px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px;flex:1}
-.label{font-size:12px;color:var(--muted)}.value{font-size:25px;font-weight:800;margin-top:5px}.positive{color:var(--green)}.negative{color:var(--red)}
-.section-title{font-size:17px;font-weight:750;margin:20px 2px 10px}
-.chart{height:125px;width:100%;margin-top:12px}.chart svg{width:100%;height:100%;overflow:visible}
-.pill{display:inline-block;background:#24272e;color:#c9cdd4;padding:5px 9px;border-radius:20px;font-size:11px}
-.action{border:0;background:var(--red);color:white;padding:11px 14px;border-radius:11px;font-weight:700}
-.nav{position:fixed;bottom:0;left:0;right:0;background:#141619;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:9px 3px calc(9px + env(safe-area-inset-bottom));z-index:4}
-.nav button{background:none;border:0;color:#a6abb4;font-size:10px;display:grid;gap:4px;justify-items:center}.nav button.active{color:#fff}.nav span{font-size:19px}
-.page{display:none}.page.active{display:block}.player{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}.player:last-child{border:0}
-.note{font-size:12px;color:var(--muted);line-height:1.5}.tag{color:var(--green);font-size:11px;font-weight:800}
-@media(max-width:390px){.value{font-size:22px}.card{padding:13px}.nav button{font-size:9px}}
-</style>
-</head>
-<body>
-<header><div class="brand">MANAGER <b>FANTASY</b></div><h1 id="heading">Inicio</h1></header>
-<main class="wrap">
-<section class="page active" id="home">
-<div class="row">
-<div class="card"><div class="label">VALOR DE TU EQUIPO</div><div class="value">185,4 M</div><div class="positive">▲ +2,4 M hoy</div></div>
-<div class="card"><div class="label">DINERO DISPONIBLE</div><div class="value">12,6 M</div><div class="label">Presupuesto libre</div></div>
-</div>
-<div class="row">
-<div class="card"><div class="label">PUNTOS TOTALES</div><div class="value">1.248</div></div>
-<div class="card"><div class="label">POSICIÓN EN LIGA</div><div class="value">3.º</div></div>
-</div>
-<div class="card">
-<div style="display:flex;justify-content:space-between;align-items:center"><b>Evolución del valor del equipo</b><span class="pill">Últimos 7 días</span></div>
-<div class="value positive">+6,8 M <small style="font-size:13px">(+3,8 %)</small></div>
-<div class="label">Subida acumulada de tu plantilla</div>
-<div class="chart"><svg viewBox="0 0 320 115" preserveAspectRatio="none"><defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#39c987" stop-opacity=".28"/><stop offset="1" stop-color="#39c987" stop-opacity="0"/></linearGradient></defs><path d="M0 94 L45 83 L90 88 L135 58 L180 65 L225 42 L270 48 L320 12 L320 115 L0 115Z" fill="url(#area)"/><polyline points="0,94 45,83 90,88 135,58 180,65 225,42 270,48 320,12" fill="none" stroke="#39c987" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<div style="display:flex;justify-content:space-between" class="label"><span>Hace 7 días</span><span>Hoy</span></div>
-</div>
-<div class="section-title">Análisis de Manager IA</div>
-<div class="card"><span class="pill">RECOMENDACIÓN</span><p style="font-weight:700;margin-bottom:5px">Vigila las subidas de valor del mercado</p><p class="note">Cuando conectes tus datos de Fantasy, aquí aparecerán recomendaciones calculadas con tu plantilla, presupuesto y próximos partidos.</p></div>
-<div class="section-title">Resumen de plantilla</div>
-<div class="card"><div class="player"><span>Jugadores en plantilla</span><b>—</b></div><div class="player"><span>Valor medio por jugador</span><b>—</b></div><div class="player"><span>Próxima jornada</span><b>—</b></div></div>
-</section>
-<section class="page" id="team"><div class="card"><b>Mi equipo</b><p class="note">La conexión con tu cuenta real de LaLiga Fantasy todavía no está configurada. No se muestran jugadores ficticios como si fueran los tuyos.</p><div class="pill">Pendiente de conectar cuenta</div></div></section>
-<section class="page" id="market"><div class="card"><b>Mercado</b><p class="note">Sección preparada para Fichar, Especular, Tendencias y Favoritos. Los precios y etiquetas de recomendado necesitan una fuente de datos conectada.</p><div class="row"><span class="pill">Fichar</span><span class="pill">Especular</span><span class="pill">Tendencias</span><span class="pill">Favoritos</span></div></div></section>
-<section class="page" id="ai"><div class="card"><b>Manager IA</b><p class="note">Aquí se mostrarán el once ideal, los cambios recomendados y la explicación de cada decisión. El asistente solo recomienda; no hará fichajes automáticamente.</p></div></section>
-<section class="page" id="league"><div class="card"><b>Mi liga</b><p class="note">Clasificación y comparación de equipos: pendiente de conectar los datos de tu liga.</p></div></section>
-<section class="page" id="settings"><div class="card"><b>Configuración</b><p class="note">Diseño oscuro con detalles rojos. La conexión de cuenta deberá hacerse mediante un método oficial o autorizado; no introduzcas aquí tu contraseña.</p></div></section>
-</main>
-<nav class="nav">
-<button class="active" data-page="home"><span>⌂</span>Inicio</button>
-<button data-page="team"><span>♙</span>Equipo</button>
-<button data-page="market"><span>⇄</span>Mercado</button>
-<button data-page="ai"><span>✦</span>Manager IA</button>
-<button data-page="league"><span>▤</span>Liga</button>
-<button data-page="settings"><span>⚙</span>Ajustes</button>
-</nav>
+:root{--bg:#0d0e10;--panel:#17191d;--panel2:#202329;--muted:#9298a3;--red:#ed343d;--green:#39c987;--line:#2a2d34}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f6f7;font:15px system-ui,-apple-system,Segoe UI,sans-serif}header{padding:22px 18px 14px;background:#111214;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}.brand{font-size:12px;letter-spacing:2px;color:var(--muted);font-weight:800}.brand b{color:var(--red)}h1{font-size:24px;margin:5px 0 0}.wrap{max-width:680px;margin:auto;padding:16px 14px 90px}.row{display:flex;gap:10px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px;flex:1;min-width:0}.label{font-size:12px;color:var(--muted)}.value{font-size:25px;font-weight:800;margin-top:5px}.positive{color:var(--green)}.negative{color:var(--red)}.section-title{font-size:17px;font-weight:750;margin:20px 2px 10px}.pill{display:inline-block;background:#24272e;color:#c9cdd4;padding:5px 9px;border-radius:20px;font-size:11px}.action{border:0;background:var(--red);color:white;padding:11px 14px;border-radius:11px;font-weight:700;cursor:pointer}.nav{position:fixed;bottom:0;left:0;right:0;background:#141619;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:9px 3px calc(9px + env(safe-area-inset-bottom));z-index:4}.nav button{background:none;border:0;color:#a6abb4;font-size:10px;display:grid;gap:4px;justify-items:center;cursor:pointer}.nav button.active{color:#fff}.nav span{font-size:19px}.page{display:none}.page.active{display:block}.player{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}.player:last-child{border:0}.note{font-size:12px;color:var(--muted);line-height:1.5}input{display:block;width:100%;padding:12px;margin:7px 0 16px;background:var(--panel2);color:white;border:1px solid #444;border-radius:10px;font:inherit}.chart{height:125px;width:100%;margin-top:12px}.chart svg{width:100%;height:100%}@media(max-width:390px){.value{font-size:22px}.card{padding:13px}.nav button{font-size:9px}}
+</style></head><body>
+<header><div class="brand">MANAGER <b>FANTASY</b></div><h1 id="heading">Inicio</h1></header><main class="wrap">
+<section class="page active" id="home"><div class="row"><div class="card"><div class="label">VALOR DE TU EQUIPO</div><div class="value" id="v-equipo"></div><div id="v-diaria"></div></div><div class="card"><div class="label">DINERO DISPONIBLE</div><div class="value" id="v-dinero"></div><div class="label">Presupuesto libre</div></div></div><div class="row"><div class="card"><div class="label">PUNTOS TOTALES</div><div class="value" id="v-puntos"></div></div><div class="card"><div class="label">POSICIÓN EN LIGA</div><div class="value" id="v-posicion"></div></div></div>
+<div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><b>Evolución del valor del equipo</b><span class="pill">Últimos 7 días</span></div><div class="value" id="v-semanal"></div><div class="label">Variación acumulada de tu plantilla</div><div class="chart"><svg viewBox="0 0 320 115" preserveAspectRatio="none" role="img" aria-label="Comparación entre valor anterior y actual"><path id="grafica" fill="none" stroke-width="3" stroke-linecap="round"/></svg></div><div style="display:flex;justify-content:space-between" class="label"><span id="anterior"></span><span id="actual"></span></div><p class="note">Comparación de dos valores; no representa un historial diario.</p></div>
+<div class="section-title">Análisis de Manager IA</div><div class="card"><span class="pill">RECOMENDACIÓN</span><p style="font-weight:700;margin-bottom:5px">Vigila las subidas de valor del mercado</p><p class="note">Las recomendaciones personalizadas requieren conectar una fuente de datos.</p></div><div class="section-title">Resumen de plantilla</div><div class="card"><div class="player"><span>Jugadores en plantilla</span><b id="v-jugadores"></b></div><div class="player"><span>Valor medio por jugador</span><b id="media"></b></div><div class="player"><span>Próxima jornada</span><b id="v-jornada"></b></div></div></section>
+<section class="page" id="team"><div class="card"><b>Mi equipo</b><p class="note">La conexión con tu cuenta real de LaLiga Fantasy todavía no está configurada.</p><span class="pill">Pendiente de conectar cuenta</span></div></section>
+<section class="page" id="market"><div class="card"><b>Mercado</b><p class="note">Los precios y recomendaciones necesitan una fuente de datos conectada.</p><div style="display:flex;flex-wrap:wrap;gap:8px"><span class="pill">Fichar</span><span class="pill">Especular</span><span class="pill">Tendencias</span><span class="pill">Favoritos</span></div></div></section>
+<section class="page" id="ai"><div class="card"><b>Manager IA</b><p class="note">Pendiente de conectar los datos para recomendar el once ideal y los cambios. No hará fichajes automáticamente.</p></div></section><section class="page" id="league"><div class="card"><b>Mi liga</b><p class="note">Clasificación y comparación de equipos: pendiente de conectar los datos de tu liga.</p></div></section>
+<section class="page" id="settings"><div class="card"><b>Editar mis datos</b><p class="note">Introduce los importes en millones de euros. Los datos se guardan en este navegador.</p><form id="form"><div id="campos"></div><button class="action" type="submit">Guardar cambios</button><p class="note" id="aviso" role="status"></p></form></div><div class="card"><b>Conexión de cuenta</b><p class="note">Pendiente de integración autorizada. No introduzcas aquí tu contraseña de Fantasy.</p></div></section></main>
+<nav class="nav"><button class="active" data-page="home"><span>⌂</span>Inicio</button><button data-page="team"><span>♙</span>Equipo</button><button data-page="market"><span>⇄</span>Mercado</button><button data-page="ai"><span>✦</span>Manager IA</button><button data-page="league"><span>▤</span>Liga</button><button data-page="settings"><span>⚙</span>Ajustes</button></nav>
 <script>
-const titles={home:"Inicio",team:"Mi equipo",market:"Mercado",ai:"Manager IA",league:"Mi liga",settings:"Configuración"};
-document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".nav button").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));document.getElementById(b.dataset.page).classList.add("active");document.getElementById("heading").textContent=titles[b.dataset.page];window.scrollTo(0,0)}));
-if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("./sw.js").catch(()=>{});
-</script>
-</body></html>
+const titles={home:'Inicio',team:'Mi equipo',market:'Mercado',ai:'Manager IA',league:'Mi liga',settings:'Configuración'};document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===b.dataset.page));document.getElementById('heading').textContent=titles[b.dataset.page];window.scrollTo(0,0)}));
+const fields=[['equipo','Valor del equipo (M €)',185.4,.01,0],['dinero','Dinero disponible (M €)',12.6,.01,null],['puntos','Puntos totales',1248,1,null],['posicion','Posición en liga',3,1,1],['diaria','Variación de hoy (M €)',2.4,.01,null],['semanal','Variación en 7 días (M €)',6.8,.01,null],['jugadores','Número de jugadores',0,1,0],['jornada','Próxima jornada (0 = sin datos)',0,1,0]];
+const key='fantasyDatos';let data=Object.fromEntries(fields.map(([k,l,v])=>[k,v]));try{const saved=JSON.parse(localStorage.getItem(key));if(saved)for(const [k,l,v,s,m] of fields){if(typeof saved[k]==='number'&&Number.isFinite(saved[k])&&(m===null||saved[k]>=m))data[k]=saved[k]}}catch(e){}
+const el=id=>document.getElementById(id);const fmt=n=>n.toLocaleString('es-ES',{maximumFractionDigits:2});const signed=n=>(n>0?'+':'')+fmt(n);const money=n=>fmt(n)+' M';
+for(const [k,l,v,s,m] of fields){const label=document.createElement('label');label.htmlFor='i-'+k;label.textContent=l;const input=document.createElement('input');input.id='i-'+k;input.type='number';input.step=s;input.required=true;if(m!==null)input.min=m;input.value=data[k];el('campos').append(label,input)}
+function render(){for(const k of ['equipo','dinero'])el('v-'+k).textContent=money(data[k]);el('v-puntos').textContent=fmt(data.puntos);el('v-posicion').textContent=fmt(data.posicion)+'.º';el('v-jugadores').textContent=data.jugadores||'—';el('v-jornada').textContent=data.jornada||'—';el('media').textContent=data.jugadores?money(data.equipo/data.jugadores):'—';const prev=data.equipo-data.semanal;el('v-diaria').textContent=signed(data.diaria)+' M hoy';el('v-diaria').className=data.diaria<0?'negative':'positive';el('v-semanal').textContent=signed(data.semanal)+' M'+(prev>0?' ('+signed(data.semanal/prev*100)+' %)':'');el('v-semanal').className='value '+(data.semanal<0?'negative':'positive');el('anterior').textContent='Hace 7 días: '+money(prev);el('actual').textContent='Hoy: '+money(data.equipo);el('grafica').setAttribute('d',data.semanal>0?'M 4 100 L 316 15':data.semanal<0?'M 4 15 L 316 100':'M 4 57 L 316 57');el('grafica').setAttribute('stroke',data.semanal<0?'#ed343d':'#39c987')}
+el('form').addEventListener('submit',e=>{e.preventDefault();const next={};for(const [k] of fields)next[k]=el('i-'+k).valueAsNumber;if(next.equipo-next.semanal<0){el('aviso').textContent='La variación semanal no puede superar el valor actual del equipo.';return}try{localStorage.setItem(key,JSON.stringify(next));data=next;render();el('aviso').textContent='Cambios guardados correctamente.'}catch(e){el('aviso').textContent='No se han podido guardar los datos en este navegador.'}});render();
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script></body></html>
