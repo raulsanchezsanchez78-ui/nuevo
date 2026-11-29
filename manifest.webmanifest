@@ -1,0 +1,9 @@
+{
+  "name": "Manager Fantasy",
+  "short_name": "Manager Fantasy",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0e10",
+  "theme_color": "#111214",
+  "description": "Panel de gestión Fantasy"
+}
