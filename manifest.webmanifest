@@ -1,9 +1,27 @@
 {
   "name": "Manager Fantasy",
-  "short_name": "Manager Fantasy",
-  "start_url": "./index.html",
+  "short_name": "Fantasy",
+  "id": "./",
+  "description": "Panel de gestión Fantasy",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#0d0e10",
   "theme_color": "#111214",
-  "description": "Panel de gestión Fantasy"
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
